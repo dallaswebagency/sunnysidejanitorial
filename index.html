@@ -1,0 +1,717 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Licensed &amp; Bonded Janitorial Services in Edmonton | Sunnyside Janitorial</title>
+<meta name="description" content="Need professional janitorial services in Edmonton? Sunnyside Janitorial is licensed, bonded, and trusted for home and office cleaning. Call (780) 667-6467 for a free quote!">
+<meta name="color-scheme" content="light">
+<link rel="icon" href="images/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --indigo:#4A3C94;
+  --ink:#211A4C;
+  --sun:#FFE449;
+  --sun-deep:#FDC347;
+  --ember:#F8573F;
+  --mist:#F3F2FA;
+  --paper:#FFFFFF;
+  --text:#2C2654;
+  --soft:#625C86;
+  --line:rgba(33,26,76,.12);
+  --display:"Bricolage Grotesque", "Arial Narrow", Arial, sans-serif;
+  --body:"Figtree", "Segoe UI", Helvetica, Arial, sans-serif;
+  --wrap:1220px;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+  color-scheme:light;
+}
+*,*::before,*::after{box-sizing:inherit;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 90px);background:var(--paper)}
+body{font-family:var(--body);color:var(--text);background:var(--paper);font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+a:focus-visible,button:focus-visible{outline:3px solid var(--ember);outline-offset:3px;border-radius:6px}
+.wrap{width:min(var(--wrap),100% - 40px);margin-inline:auto}
+h1,h2,h3,h4{font-family:var(--display);color:var(--ink);line-height:1.05;letter-spacing:-.02em;font-weight:800}
+
+/* ---------- buttons ---------- */
+.btn{display:inline-flex;align-items:center;gap:.6em;font-weight:700;font-size:16px;padding:15px 26px;border-radius:999px;transition:transform .2s ease, background .2s ease, color .2s ease, box-shadow .2s ease;border:2px solid transparent;cursor:pointer;white-space:nowrap}
+.btn-sun{background:var(--sun);color:var(--ink);box-shadow:0 6px 0 var(--sun-deep)}
+.btn-sun:hover{transform:translateY(-2px);box-shadow:0 8px 0 var(--sun-deep)}
+.btn-sun:active{transform:translateY(3px);box-shadow:0 2px 0 var(--sun-deep)}
+.btn-indigo{background:var(--indigo);color:#fff;box-shadow:0 6px 0 var(--ink)}
+.btn-indigo:hover{transform:translateY(-2px);box-shadow:0 8px 0 var(--ink)}
+.btn-line{border-color:currentColor;color:var(--ink)}
+.btn-line:hover{background:var(--ink);color:#fff;border-color:var(--ink)}
+.btn svg{width:18px;height:18px;flex:none}
+
+/* ---------- top bar ---------- */
+.topbar{background:var(--ink);color:#d9d5f2;font-size:14px}
+.topbar .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:9px 0}
+.topbar .tag{display:flex;align-items:center;gap:8px}
+.topbar .tag svg{width:16px;height:16px;color:var(--sun)}
+.topbar .links{display:flex;align-items:center;gap:22px}
+.topbar a:hover{color:var(--sun)}
+.topbar .soc{display:flex;gap:12px}
+.topbar .soc svg{width:16px;height:16px}
+
+/* ---------- header ---------- */
+.header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:saturate(1.4) blur(10px);-webkit-backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top,0px);margin-top:calc(-1 * env(safe-area-inset-top,0px))}
+.header .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px;height:84px}
+.logo img{height:58px;width:auto}
+.nav{display:flex;align-items:center;gap:4px}
+.nav > li{list-style:none;position:relative}
+.nav > li > a{display:flex;align-items:center;gap:5px;font-weight:600;font-size:15.5px;padding:10px 14px;border-radius:999px;color:var(--ink);transition:background .2s}
+.nav > li > a:hover,.nav > li > a.active{background:var(--mist)}
+.nav > li > a.active{color:var(--indigo)}
+.nav .caret{width:12px;height:12px;transition:transform .2s}
+.drop{position:absolute;top:calc(100% + 10px);left:0;min-width:250px;background:#fff;border:1px solid var(--line);border-radius:18px;padding:10px;box-shadow:0 24px 50px -20px rgba(33,26,76,.35);opacity:0;visibility:hidden;transform:translateY(6px);transition:.2s}
+.nav li:hover .drop,.nav li:focus-within .drop{opacity:1;visibility:visible;transform:none}
+.nav li:hover .caret{transform:rotate(180deg)}
+.drop a{display:block;padding:10px 14px;border-radius:12px;font-weight:500;font-size:15px}
+.drop a:hover{background:var(--mist);color:var(--indigo)}
+.head-cta{display:flex;align-items:center;gap:14px}
+.head-phone{display:flex;flex-direction:column;line-height:1.2;font-size:13px;color:var(--soft)}
+.head-phone strong{font-family:var(--display);font-size:19px;color:var(--ink);letter-spacing:-.01em}
+.burger{display:none;background:none;border:0;width:46px;height:46px;border-radius:12px;cursor:pointer;color:var(--ink)}
+.burger svg{width:28px;height:28px}
+
+/* ---------- hero ---------- */
+.hero{position:relative;background:var(--mist);overflow:hidden;isolation:isolate}
+.hero::before{content:"";position:absolute;inset:auto -10% -1px -10%;height:120px;background:var(--paper);border-radius:50% 50% 0 0/100% 100% 0 0;z-index:-1}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:30px;padding:70px 0 90px}
+.hero-pill{display:inline-flex;align-items:center;gap:10px;background:#fff;border:1px solid var(--line);padding:7px 16px 7px 8px;border-radius:999px;font-size:14.5px;font-weight:600;color:var(--indigo)}
+.hero-pill i{width:28px;height:28px;border-radius:50%;background:var(--sun);display:grid;place-items:center}
+.hero-pill i svg{width:16px;height:16px;color:var(--ember)}
+.hero h1{font-size:clamp(46px,6.6vw,92px);margin:22px 0 22px;font-weight:800;letter-spacing:-.035em;line-height:.95}
+.hero h1 .line{display:block}
+.hero h1 .swash{position:relative;display:inline-block;z-index:0}
+.hero h1 .swash svg{position:absolute;left:-2%;bottom:-.12em;width:104%;height:.42em;z-index:-1;color:var(--sun)}
+.hero-lede{font-size:19px;max-width:520px;color:var(--soft)}
+.hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin:32px 0 36px}
+.serve{border-top:1px dashed rgba(74,60,148,.3);padding-top:22px;max-width:560px}
+.serve p{font-size:14px;font-weight:600;color:var(--soft);margin-bottom:10px}
+.serve ul{display:flex;flex-wrap:wrap;gap:8px;list-style:none}
+.serve li{font-size:14.5px;font-weight:600;padding:6px 14px;border-radius:999px;background:#fff;color:var(--ink);border:1px solid var(--line)}
+
+.stage{position:relative;aspect-ratio:1/1.05;width:100%;max-width:560px;justify-self:end}
+.rays{position:absolute;inset:-18%;border-radius:50%;background:repeating-conic-gradient(from 0deg, rgba(255,228,73,.55) 0deg 7deg, transparent 7deg 18deg);-webkit-mask:radial-gradient(circle, #000 28%, transparent 68%);mask:radial-gradient(circle, #000 28%, transparent 68%);animation:spin 80s linear infinite}
+.disc{position:absolute;left:12%;right:12%;top:8%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 35% 30%, #FFF27A 0%, var(--sun) 45%, var(--sun-deep) 100%);box-shadow:0 0 0 16px rgba(255,228,73,.25),0 0 0 34px rgba(255,228,73,.12)}
+.cleaner{position:absolute;left:50%;bottom:0;transform:translateX(-46%);height:92%;width:auto;filter:drop-shadow(0 30px 30px rgba(33,26,76,.25))}
+.spark{position:absolute;color:var(--indigo);animation:twinkle 3.2s ease-in-out infinite}
+.spark svg{width:100%;height:100%}
+.spark.s1{width:34px;height:34px;top:12%;left:4%}
+.spark.s2{width:22px;height:22px;top:30%;right:2%;animation-delay:1.1s;color:var(--ember)}
+.spark.s3{width:18px;height:18px;bottom:30%;left:10%;animation-delay:2s}
+.ticket{position:absolute;left:-6%;bottom:9%;background:var(--ink);color:#fff;border-radius:22px;padding:18px 22px 18px 18px;display:flex;align-items:center;gap:14px;box-shadow:0 24px 40px -18px rgba(33,26,76,.6);transition:transform .25s}
+.ticket:hover{transform:translateY(-4px) rotate(-1deg)}
+.ticket i{width:50px;height:50px;border-radius:16px;background:var(--sun);color:var(--ink);display:grid;place-items:center;flex:none}
+.ticket i svg{width:24px;height:24px}
+.ticket small{display:block;font-size:13px;color:#c9c3ef}
+.ticket strong{font-family:var(--display);font-size:24px;letter-spacing:-.01em;color:var(--sun)}
+.sticker{position:absolute;right:0;top:6%;width:118px;height:118px;border-radius:50%;background:var(--ember);color:#fff;display:grid;place-items:center;text-align:center;font-family:var(--display);font-weight:800;line-height:1;transform:rotate(12deg);box-shadow:0 14px 30px -12px rgba(248,87,63,.7)}
+.sticker b{display:block;font-size:34px;letter-spacing:-.03em}
+.sticker span{display:block;font-size:13px;font-weight:700;margin-top:4px;font-family:var(--body)}
+.sticker::before{content:"";position:absolute;inset:7px;border:2px dashed rgba(255,255,255,.55);border-radius:50%}
+
+/* load sequence */
+.reveal{opacity:0;transform:translateY(18px);animation:rise .8s cubic-bezier(.2,.7,.2,1) forwards}
+.d1{animation-delay:.05s}.d2{animation-delay:.15s}.d3{animation-delay:.28s}.d4{animation-delay:.4s}.d5{animation-delay:.52s}
+.stage .disc{animation:sunrise 1.3s cubic-bezier(.2,.7,.2,1) both}
+.stage .cleaner{animation:pop .9s .45s cubic-bezier(.2,.8,.2,1.1) both}
+.stage .ticket{animation:rise .8s .85s cubic-bezier(.2,.7,.2,1) both}
+.stage .sticker{animation:stamp .6s 1.05s cubic-bezier(.3,1.6,.5,1) both}
+@keyframes rise{to{opacity:1;transform:none}}
+@keyframes sunrise{from{transform:translateY(40%) scale(.7);opacity:0}to{transform:none;opacity:1}}
+@keyframes pop{from{opacity:0;transform:translateX(-46%) translateY(30px)}to{opacity:1;transform:translateX(-46%)}}
+@keyframes stamp{from{opacity:0;transform:rotate(40deg) scale(1.6)}to{opacity:1;transform:rotate(12deg) scale(1)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes twinkle{0%,100%{transform:scale(1) rotate(0);opacity:1}50%{transform:scale(.55) rotate(45deg);opacity:.5}}
+
+/* ---------- trust ---------- */
+.trust{padding:10px 0 70px}
+.trust .wrap{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line);border-radius:28px;background:#fff}
+.trust-item{display:flex;align-items:center;gap:16px;padding:22px 24px}
+.trust-item + .trust-item{border-left:1px solid var(--line)}
+.trust-item .seal{width:68px;height:68px;border-radius:50%;background:#fff;border:1px solid var(--line);overflow:hidden;flex:none;display:grid;place-items:center}
+.trust-item .seal img{width:100%;height:100%;object-fit:contain}
+.trust-item p{font-weight:600;font-size:15.5px;line-height:1.35;color:var(--ink)}
+
+/* ---------- about ---------- */
+.about{padding:40px 0 110px}
+.about .wrap{display:grid;grid-template-columns:.95fr 1.05fr;gap:80px;align-items:center}
+.collage{position:relative;padding:0 40px 60px 0}
+.collage .main{border-radius:220px 220px 28px 28px;overflow:hidden;aspect-ratio:4/4.6;background:var(--mist)}
+.collage .main img{width:100%;height:100%;object-fit:cover;object-position:center 20%}
+.collage .small{position:absolute;right:0;bottom:0;width:52%;border-radius:22px;overflow:hidden;border:8px solid #fff;box-shadow:0 30px 50px -25px rgba(33,26,76,.45)}
+.collage .small img{aspect-ratio:390/250;object-fit:cover;width:100%}
+.collage .since{position:absolute;left:-18px;top:46%;background:var(--sun);color:var(--ink);font-family:var(--display);font-weight:800;font-size:17px;line-height:1.15;padding:16px 18px;border-radius:18px;transform:rotate(-5deg);max-width:170px;box-shadow:0 14px 26px -14px rgba(33,26,76,.5)}
+.about h2{font-size:clamp(30px,3.2vw,44px);margin-bottom:22px}
+.about h2 em{font-style:normal;color:var(--indigo)}
+.about .copy > p{color:var(--soft);font-size:18px}
+.why{margin:34px 0 34px;padding:26px 28px;background:var(--mist);border-radius:24px;position:relative}
+.why h3{font-size:24px;margin-bottom:10px;display:flex;align-items:center;gap:10px}
+.why h3 svg{width:26px;height:26px;color:var(--sun-deep)}
+.why p{color:var(--soft)}
+.why p + p{margin-top:10px}
+.btn-row{display:flex;flex-wrap:wrap;gap:14px}
+
+/* ---------- services ---------- */
+.services{background:var(--ink);color:#fff;padding:110px 0;position:relative;overflow:hidden;border-radius:48px 48px 0 0}
+.services::after{content:"";position:absolute;right:-220px;top:-220px;width:560px;height:560px;border-radius:50%;background:repeating-conic-gradient(from 0deg, rgba(255,255,255,.06) 0 6deg, transparent 6deg 16deg);-webkit-mask:radial-gradient(circle,#000 25%,transparent 70%);mask:radial-gradient(circle,#000 25%,transparent 70%)}
+.services .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:70px;align-items:start;position:relative;z-index:1}
+.services .head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:34px}
+.services h2{color:#fff;font-size:clamp(38px,4.6vw,64px)}
+.services .head a{color:var(--sun);font-weight:700;border-bottom:2px solid currentColor;padding-bottom:2px;white-space:nowrap}
+.svc-list{list-style:none;border-top:1px solid rgba(255,255,255,.16)}
+.svc-list li{border-bottom:1px solid rgba(255,255,255,.16)}
+.svc-list a{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:22px 4px;font-family:var(--display);font-weight:700;font-size:clamp(24px,2.7vw,38px);letter-spacing:-.02em;color:rgba(255,255,255,.55);transition:color .25s, padding .3s}
+.svc-list a .go{width:48px;height:48px;border-radius:50%;border:1.5px solid rgba(255,255,255,.25);display:grid;place-items:center;flex:none;transition:.3s}
+.svc-list a .go svg{width:20px;height:20px;transition:transform .3s}
+.svc-list a .thumb{display:none}
+.svc-list li.on a,.svc-list a:hover,.svc-list a:focus-visible{color:#fff;padding-left:14px}
+.svc-list li.on a .go{background:var(--sun);border-color:var(--sun);color:var(--ink)}
+.svc-list li.on a .go svg{transform:rotate(-45deg)}
+.svc-panel{position:sticky;top:120px;margin-top:118px;aspect-ratio:4/3.4;border-radius:32px;overflow:hidden;background:#2d2563}
+.svc-panel img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.06);transition:opacity .5s ease, transform 1.2s ease}
+.svc-panel img.on{opacity:1;transform:scale(1)}
+.svc-panel .cap{position:absolute;left:18px;right:18px;bottom:18px;background:rgba(33,26,76,.82);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);border-radius:20px;padding:16px 20px;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.svc-panel .cap span{font-family:var(--display);font-weight:700;font-size:20px}
+.svc-panel .cap a{font-weight:700;font-size:14.5px;color:var(--ink);background:var(--sun);padding:9px 16px;border-radius:999px;white-space:nowrap}
+
+/* ---------- regular cleaning for less ---------- */
+.offer{background:var(--ink);padding:0 0 0}
+.offer-inner{background:var(--sun);border-radius:48px 48px 0 0;padding:100px 0;position:relative;overflow:hidden}
+.offer-inner::before{content:"";position:absolute;left:-200px;bottom:-320px;width:760px;height:760px;border-radius:50%;background:repeating-conic-gradient(from 10deg, rgba(253,195,71,.7) 0 6deg, transparent 6deg 15deg);-webkit-mask:radial-gradient(circle,#000 20%,transparent 70%);mask:radial-gradient(circle,#000 20%,transparent 70%)}
+.offer .wrap{display:grid;grid-template-columns:auto 1fr;gap:70px;align-items:center;position:relative}
+.big30{font-family:var(--display);font-weight:800;color:var(--ink);line-height:.8;letter-spacing:-.06em;position:relative}
+.big30 small{display:block;font-size:26px;letter-spacing:-.01em;font-weight:700;margin-bottom:10px;color:var(--indigo)}
+.big30 b{font-size:clamp(130px,17vw,240px);display:block}
+.big30 b sup{font-size:.42em;vertical-align:top;position:relative;top:.12em;margin-left:4px;color:var(--ember)}
+.offer h2{font-size:clamp(34px,4vw,54px);margin-bottom:18px}
+.offer p{font-size:19px;max-width:560px;margin-bottom:30px;color:#3a3170}
+
+/* ---------- why hire ---------- */
+.hire{padding:120px 0 110px}
+.hire-head{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:60px}
+.hire-head h2{font-size:clamp(40px,5vw,70px)}
+.hire-head .btn{justify-self:end}
+.hire-grid{display:grid;grid-template-columns:repeat(3,1fr)}
+.hire-item{padding:0 40px 10px}
+.hire-item:first-child{padding-left:0}
+.hire-item + .hire-item{border-left:1px solid var(--line)}
+.hire-item .ico{width:78px;height:78px;border-radius:24px;background:var(--mist);display:grid;place-items:center;margin-bottom:28px;position:relative}
+.hire-item .ico::after{content:"";position:absolute;right:-6px;top:-6px;width:20px;height:20px;border-radius:50%;background:var(--sun)}
+.hire-item .ico svg{width:38px;height:38px;color:var(--indigo)}
+.hire-item h3{font-size:26px;margin-bottom:12px}
+.hire-item p{color:var(--soft)}
+
+/* ---------- call band ---------- */
+.call{padding:0 0 110px}
+.call-box{background:var(--indigo);border-radius:40px;padding:70px 60px;color:#fff;position:relative;overflow:hidden;display:grid;grid-template-columns:1fr auto;gap:40px;align-items:center}
+.call-box::before{content:"";position:absolute;right:-140px;bottom:-260px;width:620px;height:620px;border-radius:50%;background:repeating-conic-gradient(from 0deg, rgba(255,228,73,.22) 0 6deg, transparent 6deg 16deg);-webkit-mask:radial-gradient(circle,#000 22%,transparent 70%);mask:radial-gradient(circle,#000 22%,transparent 70%)}
+.call-box p{font-size:20px;color:#d9d4f6;margin-bottom:10px;position:relative}
+.call-box .num{font-family:var(--display);font-weight:800;font-size:clamp(46px,7vw,104px);line-height:.95;letter-spacing:-.04em;color:var(--sun);display:inline-block;position:relative;transition:transform .25s}
+.call-box .num:hover{transform:translateX(6px)}
+.call-box .btn{position:relative}
+
+/* ---------- testimonials ---------- */
+.reviews{background:var(--mist);padding:110px 0;border-radius:48px}
+.reviews .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px;align-items:start}
+.reviews h2{font-size:clamp(34px,3.8vw,52px);margin-bottom:34px}
+.who{list-style:none;display:grid;gap:10px}
+.who button{width:100%;display:flex;align-items:center;gap:14px;text-align:left;background:transparent;border:1px solid transparent;border-radius:18px;padding:12px 14px;font:inherit;cursor:pointer;color:var(--soft);transition:.25s}
+.who button .av{width:46px;height:46px;border-radius:50%;background:#fff;border:1px solid var(--line);display:grid;place-items:center;font-family:var(--display);font-weight:800;color:var(--indigo);overflow:hidden;flex:none}
+.who button .av img{width:100%;height:100%;object-fit:cover}
+.who button strong{display:block;color:var(--ink);font-size:16px}
+.who button small{font-size:13.5px}
+.who button:hover{background:rgba(255,255,255,.6)}
+.who button[aria-selected="true"]{background:#fff;border-color:var(--line);box-shadow:0 14px 30px -20px rgba(33,26,76,.5)}
+.who button[aria-selected="true"] .av{background:var(--sun);border-color:var(--sun);color:var(--ink)}
+.quote-card{background:#fff;border-radius:36px;padding:56px 56px 44px;position:relative;min-height:440px;display:flex;flex-direction:column}
+.quote-card .mark{width:70px;height:70px;border-radius:50%;background:var(--sun);display:grid;place-items:center;margin-bottom:28px}
+.quote-card .mark svg{width:30px;height:30px;color:var(--ink)}
+.quote-card .stars{display:flex;gap:4px;color:var(--sun-deep);margin-bottom:16px}
+.quote-card .stars svg{width:20px;height:20px}
+.quote-card blockquote{font-size:21px;line-height:1.6;color:var(--ink);flex:1;transition:opacity .3s}
+.quote-card blockquote.fade{opacity:0}
+.quote-card footer{display:flex;justify-content:space-between;align-items:center;gap:20px;margin-top:30px;padding-top:24px;border-top:1px solid var(--line)}
+.quote-card cite{font-style:normal;font-family:var(--display);font-weight:700;font-size:20px;color:var(--ink)}
+.quote-card cite small{display:block;font-family:var(--body);font-weight:500;font-size:14px;color:var(--soft)}
+.arrows{display:flex;gap:10px}
+.arrows button{width:50px;height:50px;border-radius:50%;border:1.5px solid var(--line);background:#fff;cursor:pointer;display:grid;place-items:center;color:var(--ink);transition:.2s}
+.arrows button:hover{background:var(--ink);color:#fff;border-color:var(--ink)}
+.arrows svg{width:20px;height:20px}
+
+/* ---------- blog ---------- */
+.blog{padding:110px 0}
+.blog .head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:44px}
+.blog h2{font-size:clamp(38px,4.6vw,64px)}
+.posts{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:28px}
+.post{display:flex;flex-direction:column;gap:18px}
+.post .ph{border-radius:26px;overflow:hidden;aspect-ratio:4/3;background:var(--mist)}
+.post:first-child .ph{aspect-ratio:4/3.15}
+.post .ph img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+.post:hover .ph img{transform:scale(1.05)}
+.post time{font-size:14px;font-weight:600;color:var(--indigo);display:flex;align-items:center;gap:8px}
+.post time::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--sun-deep)}
+.post h3{font-size:23px;line-height:1.2;letter-spacing:-.015em}
+.post:first-child h3{font-size:28px}
+.post h3 a:hover{color:var(--indigo)}
+.post .more{font-weight:700;font-size:15px;color:var(--ink);border-bottom:2px solid var(--sun);align-self:flex-start;padding-bottom:2px}
+
+/* ---------- footer ---------- */
+.footer{background:var(--ink);color:#c9c3ef;border-radius:48px 48px 0 0;padding:90px 0 0;position:relative;overflow:hidden}
+.footer::before{content:"";position:absolute;right:-160px;top:-260px;width:620px;height:620px;border-radius:50%;background:repeating-conic-gradient(from 0deg, rgba(255,255,255,.05) 0 6deg, transparent 6deg 16deg);-webkit-mask:radial-gradient(circle,#000 25%,transparent 70%);mask:radial-gradient(circle,#000 25%,transparent 70%)}
+.foot-cta{display:flex;justify-content:space-between;align-items:center;gap:30px;padding-bottom:60px;border-bottom:1px solid rgba(255,255,255,.12);position:relative}
+.foot-cta h2{color:#fff;font-size:clamp(34px,4.4vw,60px);max-width:700px}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:50px;padding:60px 0;position:relative}
+.foot-logo{display:inline-block;background:#fff;padding:12px 18px;border-radius:20px;margin-bottom:20px}
+.foot-logo img{height:52px;width:auto}
+.foot-grid h4{color:#fff;font-size:19px;margin-bottom:18px;letter-spacing:-.01em}
+.foot-grid ul{list-style:none;display:grid;gap:10px}
+.foot-grid a:hover{color:var(--sun)}
+.foot-contact li{display:flex;gap:12px;align-items:flex-start}
+.foot-contact svg{width:18px;height:18px;color:var(--sun);flex:none;margin-top:4px}
+.foot-soc{display:flex;gap:10px;margin-top:22px}
+.foot-soc a{width:42px;height:42px;border-radius:50%;border:1px solid rgba(255,255,255,.2);display:grid;place-items:center;transition:.2s}
+.foot-soc a:hover{background:var(--sun);color:var(--ink);border-color:var(--sun)}
+.foot-soc svg{width:18px;height:18px}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);padding:24px 0 30px;display:flex;justify-content:space-between;gap:20px;font-size:14px;position:relative}
+.foot-bottom a{color:var(--sun);font-weight:600}
+.foot-bottom a:hover{text-decoration:underline}
+
+/* ---------- responsive ---------- */
+@media (max-width:1100px){
+  .nav,.head-phone{display:none}
+  .burger{display:grid;place-items:center}
+  .nav.open{display:flex;position:fixed;top:calc(env(safe-area-inset-top,0px) + 84px);left:0;right:0;bottom:0;background:#fff;flex-direction:column;align-items:stretch;padding:20px;overflow:auto;gap:2px;z-index:60}
+  .nav.open > li > a{font-size:20px;padding:14px 16px}
+  .nav.open .drop{position:static;opacity:1;visibility:visible;transform:none;box-shadow:none;border:0;padding:0 0 0 16px}
+  .hero .wrap{grid-template-columns:1fr;padding-top:50px}
+  .stage{justify-self:center;max-width:480px}
+  .about .wrap,.services .wrap,.reviews .wrap{grid-template-columns:1fr;gap:50px}
+  .svc-panel{display:none}
+  .svc-list a .thumb{display:block;width:74px;height:56px;border-radius:12px;overflow:hidden;flex:none;margin-right:auto;margin-left:0;order:-1}
+  .svc-list a{justify-content:flex-start}
+  .svc-list a .go{margin-left:auto}
+  .svc-list a .thumb img{width:100%;height:100%;object-fit:cover}
+  .trust .wrap{grid-template-columns:1fr 1fr}
+  .trust-item:nth-child(3){border-left:0}
+  .trust-item:nth-child(n+3){border-top:1px solid var(--line)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:760px){
+  body{font-size:16px}
+  .topbar .tag{display:none}
+  .topbar .wrap{justify-content:center}
+  .topbar .links{gap:16px;font-size:13px}
+  .topbar .email{display:none}
+  .header .wrap{height:74px}
+  .logo img{height:46px}
+  .head-cta .btn{padding:11px 18px;font-size:14.5px}
+  .nav.open{top:calc(env(safe-area-inset-top,0px) + 74px)}
+  .ticket{left:0;bottom:4%;padding:12px 16px 12px 12px}
+  .ticket strong{font-size:19px}
+  .ticket i{width:40px;height:40px}
+  .sticker{width:92px;height:92px}
+  .sticker b{font-size:26px}
+  .trust .wrap{grid-template-columns:1fr}
+  .trust-item + .trust-item{border-left:0;border-top:1px solid var(--line)}
+  .collage{padding:0 20px 50px 0}
+  .collage .since{left:-6px}
+  .offer .wrap{grid-template-columns:1fr;gap:20px}
+  .hire-head{grid-template-columns:1fr}
+  .hire-head .btn{justify-self:start}
+  .hire-grid{grid-template-columns:1fr;gap:40px}
+  .hire-item{padding:0}
+  .hire-item + .hire-item{border-left:0;border-top:1px solid var(--line);padding-top:40px}
+  .call-box{grid-template-columns:1fr;padding:50px 28px;border-radius:30px}
+  .quote-card{padding:36px 26px 30px;min-height:0}
+  .quote-card blockquote{font-size:18px}
+  .posts{grid-template-columns:1fr}
+  .blog .head,.services .head,.foot-cta{flex-direction:column;align-items:flex-start}
+  .foot-grid{grid-template-columns:1fr;gap:36px}
+  .foot-bottom{flex-direction:column}
+  .services,.offer-inner,.footer{border-radius:32px 32px 0 0}
+  .reviews{border-radius:32px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .reveal{opacity:1;transform:none}
+  html{scroll-behavior:auto}
+}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-phone" viewBox="0 0 24 24"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M4 5h16a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm-1 1 9 7 9-7"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.6" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+  <symbol id="i-fb" viewBox="0 0 24 24"><path fill="currentColor" d="M14 8h3V4h-3c-2.8 0-4.5 1.8-4.5 4.6V11H7v4h2.5v8h4v-8H16l.6-4h-3.1V9c0-.6.4-1 1-1z"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><path stroke="currentColor" stroke-width="2.2" stroke-linecap="round" d="M12 1.8v2.6M12 19.6v2.6M1.8 12h2.6M19.6 12h2.6M4.8 4.8l1.8 1.8M17.4 17.4l1.8 1.8M4.8 19.2l1.8-1.8M17.4 6.6l1.8-1.8"/></symbol>
+  <symbol id="i-spark" viewBox="0 0 24 24"><path fill="currentColor" d="M12 0c.8 6.4 5.6 11.2 12 12-6.4.8-11.2 5.6-12 12-.8-6.4-5.6-11.2-12-12C6.4 11.2 11.2 6.4 12 0z"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path fill="currentColor" d="m12 2 3 6.6 7.2.8-5.4 4.8 1.5 7.1L12 17.7l-6.3 3.6 1.5-7.1L1.8 9.4 9 8.6z"/></symbol>
+  <symbol id="i-caret" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" d="m6 9 6 6 6-6"/></symbol>
+</svg>
+
+<!-- Top bar -->
+<div class="topbar">
+  <div class="wrap">
+    <div class="tag"><svg><use href="#i-sun"/></svg>The Best Office Cleaning Service in Edmonton, AB</div>
+    <div class="links">
+      <a href="tel:7806676467">(780) 667-6467</a>
+      <a class="email" href="mailto:info@sunnysidejanitorial.ca">info@sunnysidejanitorial.ca</a>
+      <div class="soc">
+        <a href="https://www.facebook.com/SunnysideJanitorial/" target="_blank" rel="noopener" aria-label="Facebook"><svg><use href="#i-fb"/></svg></a>
+        <a href="https://maps.app.goo.gl/w3TmYbDdyGnXDUMk8" target="_blank" rel="noopener" aria-label="Find us on Google Maps"><svg><use href="#i-pin"/></svg></a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Header -->
+<header class="header">
+  <div class="wrap">
+    <a class="logo" href="https://www.sunnysidejanitorial.ca/" aria-label="Sunnyside Janitorial home"><img src="images/logo.png" alt="Sunnyside Janitorial Service" width="345" height="112"></a>
+    <ul class="nav" id="nav">
+      <li><a class="active" href="https://www.sunnysidejanitorial.ca/">Home</a></li>
+      <li><a href="https://www.sunnysidejanitorial.ca/about/">About</a></li>
+      <li><a href="https://www.sunnysidejanitorial.ca/janitorial-services/">Janitorial Services</a></li>
+      <li>
+        <a href="https://www.sunnysidejanitorial.ca/services/">Other Services <svg class="caret"><use href="#i-caret"/></svg></a>
+        <div class="drop">
+          <a href="https://www.sunnysidejanitorial.ca/services/carpet-cleaning/">Carpet Cleaning</a>
+          <a href="https://www.sunnysidejanitorial.ca/services/construction-cleanup/">Construction Cleanup</a>
+          <a href="https://www.sunnysidejanitorial.ca/services/landscaping-service/">Landscaping</a>
+          <a href="https://www.sunnysidejanitorial.ca/services/medical-clinic-cleaning/">Medical Clinic Cleaning</a>
+          <a href="https://www.sunnysidejanitorial.ca/services/industrial-cleaning/">Industrial Cleaning</a>
+        </div>
+      </li>
+      <li><a href="https://www.sunnysidejanitorial.ca/contact/">Contact</a></li>
+    </ul>
+    <div class="head-cta">
+      <a class="head-phone" href="tel:7806676467">Call for a free quote<strong>(780) 667-6467</strong></a>
+      <a class="btn btn-indigo" href="https://www.sunnysidejanitorial.ca/free-quote/">Free Quote</a>
+      <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" d="M4 7h16M4 12h16M4 17h10"/></svg></button>
+    </div>
+  </div>
+</header>
+
+<main>
+<!-- Hero -->
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <span class="hero-pill reveal d1"><i><svg><use href="#i-sun"/></svg></i>Licensed &amp; bonded janitorial services in Edmonton</span>
+      <h1 class="reveal d2"><span class="line">We like when</span><span class="line">it’s clean around!</span></h1>
+      <p class="hero-lede reveal d3">Professional cleaning services from Sunnyside Janitorial, a commercial cleaning company located in Edmonton, Alberta.</p>
+      <div class="hero-actions reveal d4">
+        <a class="btn btn-sun" href="https://www.sunnysidejanitorial.ca/free-quote/">Get a Free Quote</a>
+        <a class="btn btn-line" href="tel:7806676467"><svg><use href="#i-phone"/></svg>(780) 667-6467</a>
+      </div>
+      <div class="serve reveal d5">
+        <p>Top notch janitorial services for</p>
+        <ul>
+          <li>Industries</li><li>Business parks</li><li>Condo complexes</li><li>Small to medium size offices</li><li>Clinics</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="stage" aria-hidden="false">
+      <div class="rays"></div>
+      <div class="disc"></div>
+      <span class="spark s1"><svg><use href="#i-spark"/></svg></span>
+      <span class="spark s2"><svg><use href="#i-spark"/></svg></span>
+      <span class="spark s3"><svg><use href="#i-spark"/></svg></span>
+      <img class="cleaner" src="images/hero-cleaner.png" alt="Sunnyside cleaner with mop and bucket providing janitorial cleaning service" width="349" height="558">
+      <div class="sticker"><div><b>100%</b><span>free quote</span></div></div>
+      <a class="ticket" href="tel:7806676467">
+        <i><svg><use href="#i-phone"/></svg></i>
+        <span><small>Call now for a free quote</small><strong>(780) 667-6467</strong></span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- Trust -->
+<section class="trust" aria-label="Why customers trust us">
+  <div class="wrap">
+    <div class="trust-item"><span class="seal"><img src="images/badge-eco.jpg" alt="Eco-friendly"></span><p>Environmentally safe cleaning products</p></div>
+    <div class="trust-item"><span class="seal"><img src="images/badge-bonded.jpg" alt="Fully bonded and insured"></span><p>Hire with confidence</p></div>
+    <div class="trust-item"><span class="seal"><img src="images/badge-satisfaction.jpg" alt="100% satisfaction guaranteed"></span><p>Hundreds of satisfied customers</p></div>
+    <div class="trust-item"><span class="seal"><img src="images/badge-wcb.png" alt="Workers’ Compensation Board Alberta"></span><p>WCB member</p></div>
+  </div>
+</section>
+
+<!-- About / Welcome -->
+<section class="about" id="about">
+  <div class="wrap">
+    <div class="collage">
+      <div class="main"><img src="images/about-cleaner.jpg" alt="Sunnyside Janitorial cleaner in an Edmonton office"></div>
+      <div class="small"><img src="images/about-gloves.jpg" alt="Cleaning a desk surface with gloves and spray"></div>
+      <div class="since">Weekly &amp; daily cleaning services</div>
+    </div>
+    <div class="copy">
+      <h2>Welcome to Sunnyside Janitorial, professional cleaning service provider in Edmonton, Alberta</h2>
+      <p>We are a professional commercial cleaning service company located in Edmonton, Alberta that provides top notch janitorial services to industries, business parks, condo complexes, small to medium size office and clinics and more. Contact us now for a 100% free no obligation quotation.</p>
+      <div class="why">
+        <h3><svg><use href="#i-sun"/></svg>Why Sunnyside?</h3>
+        <p>See the difference a professional cleaning company can make in your office when you hire Sunnyside Janitor Service.</p>
+        <p>We have a highly trained and dedicated staff, available for weekly and daily cleaning services that are custom tailored to meet every client’s individual needs.</p>
+      </div>
+      <div class="btn-row">
+        <a class="btn btn-indigo" href="https://www.sunnysidejanitorial.ca/free-quote/">Free Quote</a>
+        <a class="btn btn-line" href="https://www.sunnysidejanitorial.ca/about/">Read more</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Services -->
+<section class="services" id="services">
+  <div class="wrap">
+    <div>
+      <div class="head">
+        <h2>Our services</h2>
+        <a href="https://www.sunnysidejanitorial.ca/services/">All services</a>
+      </div>
+      <ul class="svc-list" id="svcList">
+        <li class="on" data-img="0"><a href="https://www.sunnysidejanitorial.ca/janitorial-services/"><span class="thumb"><img src="images/service-janitorial.jpg" alt=""></span>Janitorial Services<span class="go"><svg><use href="#i-arrow"/></svg></span></a></li>
+        <li data-img="1"><a href="https://www.sunnysidejanitorial.ca/services/carpet-cleaning/"><span class="thumb"><img src="images/service-carpet.jpg" alt=""></span>Carpet Cleaning<span class="go"><svg><use href="#i-arrow"/></svg></span></a></li>
+        <li data-img="2"><a href="https://www.sunnysidejanitorial.ca/services/construction-cleanup/"><span class="thumb"><img src="images/service-construction.jpg" alt=""></span>Construction Cleanup<span class="go"><svg><use href="#i-arrow"/></svg></span></a></li>
+        <li data-img="3"><a href="https://www.sunnysidejanitorial.ca/services/landscaping-service/"><span class="thumb"><img src="images/service-landscaping.jpg" alt=""></span>Landscaping<span class="go"><svg><use href="#i-arrow"/></svg></span></a></li>
+        <li data-img="4"><a href="https://www.sunnysidejanitorial.ca/services/medical-clinic-cleaning/"><span class="thumb"><img src="images/service-medical.jpg" alt=""></span>Medical Clinic Cleaning<span class="go"><svg><use href="#i-arrow"/></svg></span></a></li>
+        <li data-img="5"><a href="https://www.sunnysidejanitorial.ca/services/industrial-cleaning/"><span class="thumb"><img src="images/service-industrial.jpg" alt=""></span>Industrial Cleaning<span class="go"><svg><use href="#i-arrow"/></svg></span></a></li>
+      </ul>
+    </div>
+    <div class="svc-panel" id="svcPanel">
+      <img class="on" src="images/service-janitorial.jpg" alt="Janitorial services">
+      <img src="images/service-carpet.jpg" alt="Carpet cleaning">
+      <img src="images/service-construction.jpg" alt="Construction cleanup">
+      <img src="images/service-landscaping.jpg" alt="Landscaping">
+      <img src="images/service-medical.jpg" alt="Medical clinic cleaning">
+      <img src="images/service-industrial.jpg" alt="Industrial cleaning">
+      <div class="cap"><span id="svcName">Janitorial Services</span><a id="svcLink" href="https://www.sunnysidejanitorial.ca/janitorial-services/">Learn more</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- Regular cleaning for less -->
+<section class="offer">
+  <div class="offer-inner">
+    <div class="wrap">
+      <div class="big30"><small>Save up to</small><b>30<sup>%</sup></b></div>
+      <div>
+        <h2>Regular cleaning for less</h2>
+        <p>Let us prove to you that we are the best cleaning company in Edmonton Area! We take pride in our work and will always ensure that your buildings are kept spotless, both inside and out.</p>
+        <a class="btn btn-indigo" href="https://www.sunnysidejanitorial.ca/free-quote/">Free Quote</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Why hire us -->
+<section class="hire">
+  <div class="wrap">
+    <div class="hire-head">
+      <h2>Why hire us</h2>
+      <a class="btn btn-line" href="https://www.sunnysidejanitorial.ca/about/">Read more</a>
+    </div>
+    <div class="hire-grid">
+      <div class="hire-item">
+        <div class="ico"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="20" cy="13" r="6"/><path d="M8 34c1.5-7 6.4-10.5 12-10.5S30.5 27 32 34"/><path d="m15 29 3.5 3 6.5-6"/></svg></div>
+        <h3>Highly-trained staff</h3>
+        <p>At Sunnyside Janitorial, all our cleaners are trained professionals who care for the job they do</p>
+      </div>
+      <div class="hire-item">
+        <div class="ico"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M14 14h9l4 6v13a2 2 0 0 1-2 2H14a2 2 0 0 1-2-2V16a2 2 0 0 1 2-2z"/><path d="M16 14V9h6v5M22 9h6l-2 4"/><path d="M33 7v2M36 10h-2M33 13v-2"/><path d="M16 24h7"/></svg></div>
+        <h3>Quality cleaning tools</h3>
+        <p>We only use name brand commercial cleaning products that are environmentally safe and provide top notch results</p>
+      </div>
+      <div class="hire-item">
+        <div class="ico"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="21" cy="22" r="12"/><path d="M21 15v7l5 3M17 5h8M21 5v5M4 18h5M3 24h6M5 30h5"/></svg></div>
+        <h3>Fast &amp; effective service</h3>
+        <p>Our trained staff specializes in fast turnaround when it comes to cleaning an office, an entire floor or a complete building</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Call band -->
+<section class="call">
+  <div class="wrap">
+    <div class="call-box">
+      <div>
+        <p>For professional commercial cleaning services, call</p>
+        <a class="num" href="tel:7806676467">(780) 667-6467</a>
+      </div>
+      <a class="btn btn-sun" href="https://www.sunnysidejanitorial.ca/contact/">Contact us</a>
+    </div>
+  </div>
+</section>
+
+<!-- Testimonials -->
+<section class="reviews" id="reviews">
+  <div class="wrap">
+    <div>
+      <h2>What our customers have to say about our cleaning service</h2>
+      <ul class="who" role="tablist" id="who">
+        <li><button role="tab" aria-selected="true" data-i="0"><span class="av"><img src="images/client-jerry.png" alt=""></span><span><strong>Jerry Wang</strong><small>Home renovation cleanup</small></span></button></li>
+        <li><button role="tab" aria-selected="false" data-i="1"><span class="av">AB</span><span><strong>Adam Baxter</strong><small>Event at the Edmonton Expo</small></span></button></li>
+        <li><button role="tab" aria-selected="false" data-i="2"><span class="av">SL</span><span><strong>Samantha Ly</strong><small>Rivercrest</small></span></button></li>
+        <li><button role="tab" aria-selected="false" data-i="3"><span class="av"><svg width="22" height="22"><use href="#i-sun"/></svg></span><span><strong>Long-time client</strong><small>Subdivision in south west Edmonton</small></span></button></li>
+      </ul>
+    </div>
+    <div class="quote-card">
+      <div class="mark"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M10 6C6 7 3.5 10 3.5 14.5V19h6.5v-6.5H7c0-2.5 1.3-4 3.5-4.6zm10.5 0c-4 1-6.5 4-6.5 8.5V19h6.5v-6.5h-3c0-2.5 1.3-4 3.5-4.6z"/></svg></div>
+      <div class="stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div>
+      <blockquote id="quoteText">Great service! Their cleaners were on time and extremely thorough. We just got done with a major renovation and the cleaners were able to remove all of the dust that had accumulated within our house. The cleaners were friendly and knew exactly what needed to get done. I would highly recommend using this service. I have used other services in the past and this was far superior to any other cleaning service. We will be using this again in the near future!!</blockquote>
+      <footer>
+        <cite id="quoteName">Jerry Wang<small>Home renovation cleanup</small></cite>
+        <div class="arrows">
+          <button id="prev" aria-label="Previous review"><svg style="transform:rotate(180deg)"><use href="#i-arrow"/></svg></button>
+          <button id="next" aria-label="Next review"><svg><use href="#i-arrow"/></svg></button>
+        </div>
+      </footer>
+    </div>
+  </div>
+</section>
+
+<!-- Blog -->
+<section class="blog">
+  <div class="wrap">
+    <div class="head">
+      <h2>Our blog</h2>
+    </div>
+    <div class="posts">
+      <article class="post">
+        <a class="ph" href="https://www.sunnysidejanitorial.ca/professional-cleaning-is-highly-important-at-the-end-of-winter-season-2/"><img src="images/blog-office-cleaning.jpg" alt="Couple cleaning an office"></a>
+        <time datetime="2019-07-25">July 25, 2019</time>
+        <h3><a href="https://www.sunnysidejanitorial.ca/professional-cleaning-is-highly-important-at-the-end-of-winter-season-2/">Professional cleaning is highly important at the end of winter season</a></h3>
+        <a class="more" href="https://www.sunnysidejanitorial.ca/professional-cleaning-is-highly-important-at-the-end-of-winter-season-2/">Read more</a>
+      </article>
+      <article class="post">
+        <a class="ph" href="https://www.sunnysidejanitorial.ca/importance-of-sanitation-in-restaurants-and-food-establishments-2/"><img src="images/blog-commercial-cleaning.jpg" alt="Tools for commercial cleaning"></a>
+        <time datetime="2019-07-18">July 18, 2019</time>
+        <h3><a href="https://www.sunnysidejanitorial.ca/importance-of-sanitation-in-restaurants-and-food-establishments-2/">Importance of sanitation in restaurants and food establishments</a></h3>
+        <a class="more" href="https://www.sunnysidejanitorial.ca/importance-of-sanitation-in-restaurants-and-food-establishments-2/">Read more</a>
+      </article>
+      <article class="post">
+        <a class="ph" href="https://www.sunnysidejanitorial.ca/professional-cleaning-is-highly-important-at-the-end-of-winter-season/"><img src="images/blog-steam-cleaning.jpg" alt="Janitorial cleaning services Spruce Grove"></a>
+        <time datetime="2019-05-05">May 5, 2019</time>
+        <h3><a href="https://www.sunnysidejanitorial.ca/professional-cleaning-is-highly-important-at-the-end-of-winter-season/">Professional cleaning is highly important at the end of winter season</a></h3>
+        <a class="more" href="https://www.sunnysidejanitorial.ca/professional-cleaning-is-highly-important-at-the-end-of-winter-season/">Read more</a>
+      </article>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="wrap">
+    <div class="foot-cta">
+      <h2>Contact us now for a 100% free, no obligation quotation.</h2>
+      <a class="btn btn-sun" href="https://www.sunnysidejanitorial.ca/free-quote/">Free Quote</a>
+    </div>
+    <div class="foot-grid">
+      <div>
+        <a class="foot-logo" href="https://www.sunnysidejanitorial.ca/"><img src="images/logo.png" alt="Sunnyside Janitorial Service" width="345" height="112"></a>
+        <p>Licensed, bonded, and trusted for home and office cleaning. The best office cleaning service in Edmonton, AB.</p>
+        <div class="foot-soc">
+          <a href="https://www.facebook.com/SunnysideJanitorial/" target="_blank" rel="noopener" aria-label="Facebook"><svg><use href="#i-fb"/></svg></a>
+          <a href="https://maps.app.goo.gl/w3TmYbDdyGnXDUMk8" target="_blank" rel="noopener" aria-label="Find us on Google Maps"><svg><use href="#i-pin"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="https://www.sunnysidejanitorial.ca/">Home</a></li>
+          <li><a href="https://www.sunnysidejanitorial.ca/about/">About</a></li>
+          <li><a href="https://www.sunnysidejanitorial.ca/free-quote/">Free Quote</a></li>
+          <li><a href="https://www.sunnysidejanitorial.ca/contact/">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <ul>
+          <li><a href="https://www.sunnysidejanitorial.ca/janitorial-services/">Janitorial Services</a></li>
+          <li><a href="https://www.sunnysidejanitorial.ca/services/carpet-cleaning/">Carpet Cleaning</a></li>
+          <li><a href="https://www.sunnysidejanitorial.ca/services/construction-cleanup/">Construction Cleanup</a></li>
+          <li><a href="https://www.sunnysidejanitorial.ca/services/landscaping-service/">Landscaping</a></li>
+          <li><a href="https://www.sunnysidejanitorial.ca/services/medical-clinic-cleaning/">Medical Clinic Cleaning</a></li>
+          <li><a href="https://www.sunnysidejanitorial.ca/services/industrial-cleaning/">Industrial Cleaning</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Get in touch</h4>
+        <ul class="foot-contact">
+          <li><svg><use href="#i-phone"/></svg><a href="tel:7806676467">(780) 667-6467</a></li>
+          <li><svg><use href="#i-mail"/></svg><a href="mailto:info@sunnysidejanitorial.ca">info@sunnysidejanitorial.ca</a></li>
+          <li><svg><use href="#i-pin"/></svg><a href="https://maps.app.goo.gl/w3TmYbDdyGnXDUMk8" target="_blank" rel="noopener">Find us on Google Maps</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Sunnyside Janitorial Services Edmonton – Best Office Cleaning Service in Alberta. All rights reserved.</span>
+      <span>Design by <a href="https://cleaningdigital.ca/" target="_blank" rel="noopener">Cleaning Digital.</a></span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  // mobile menu
+  var burger=document.getElementById('burger'),nav=document.getElementById('nav');
+  burger.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open);
+    document.body.style.overflow=open?'hidden':'';
+  });
+
+  // services image swap
+  var items=document.querySelectorAll('#svcList li'),imgs=document.querySelectorAll('#svcPanel img'),
+      nm=document.getElementById('svcName'),lk=document.getElementById('svcLink');
+  items.forEach(function(li){
+    function act(){
+      items.forEach(function(x){x.classList.remove('on')});li.classList.add('on');
+      var i=+li.dataset.img;imgs.forEach(function(im,k){im.classList.toggle('on',k===i)});
+      var a=li.querySelector('a');nm.textContent=a.textContent.trim();lk.href=a.href;
+    }
+    li.addEventListener('mouseenter',act);li.querySelector('a').addEventListener('focus',act);
+  });
+
+  // testimonials
+  var data=[
+    {t:"Great service! Their cleaners were on time and extremely thorough. We just got done with a major renovation and the cleaners were able to remove all of the dust that had accumulated within our house. The cleaners were friendly and knew exactly what needed to get done. I would highly recommend using this service. I have used other services in the past and this was far superior to any other cleaning service. We will be using this again in the near future!!",n:"Jerry Wang",s:"Home renovation cleanup"},
+    {t:"We worked with Sunnyside on a recent event at the Edmonton Expo, and the team was amazing. They went over and above again and again and again. From the initial pricing to the on site execution, everything and everyone was a pleasure. When you plan a special event, the “core” team you have are the people who tend to be behind the scenes. The team at Sunnyside Janitorial are fantastic. You know you are in good hands here!",n:"Adam Baxter",s:"Event at the Edmonton Expo"},
+    {t:"We are so glad to have found Sunnyside Janitorial. Jake and his team have been thorough with their cleaning and they know what it takes to meet hygiene standards of a medical clinic. We tried other companies in St. Albert and then we tried them and the difference could be seen from day one. Thank you for your Reliable and Efficient Cleaning Service",n:"Samantha Ly",s:"Rivercrest"},
+    {t:"Sunnyside is a superb commercial cleaning company. We have worked with them for years and they have handled small and large jobs like a pro for us. We found them on a whim when searching the “the best industrial cleaning company” when we were building a subdivision in south west Edmonton. Due to the by laws of the condo board, we needed a company that was detailed oriented and would pickup the construction materials left over on time. Jake ensured that his crew always showed up on time and went the extra mile to make the condo board happy.",n:"Long-time client",s:"Subdivision in south west Edmonton"}
+  ];
+  var cur=0,q=document.getElementById('quoteText'),qn=document.getElementById('quoteName'),tabs=document.querySelectorAll('#who button');
+  function show(i){
+    cur=(i+data.length)%data.length;
+    tabs.forEach(function(b,k){b.setAttribute('aria-selected',k===cur)});
+    q.classList.add('fade');
+    setTimeout(function(){
+      q.textContent=data[cur].t;
+      qn.innerHTML='';qn.appendChild(document.createTextNode(data[cur].n));
+      var sm=document.createElement('small');sm.textContent=data[cur].s;qn.appendChild(sm);
+      q.classList.remove('fade');
+    },220);
+  }
+  tabs.forEach(function(b){b.addEventListener('click',function(){show(+b.dataset.i)})});
+  document.getElementById('prev').addEventListener('click',function(){show(cur-1)});
+  document.getElementById('next').addEventListener('click',function(){show(cur+1)});
+})();
+</script>
+</body>
+</html>
